@@ -1,0 +1,133 @@
+# ESP32 Captive Portal – Cybersecurity Awareness Demo
+
+
+## 📌 Project Overview
+
+This project demonstrates how an ESP32 microcontroller can create a Wi-Fi Access Point and host a Captive Portal using DNS redirection and an embedded web server.
+
+Captive portals are commonly used on public Wi-Fi networks. However, malicious or fake captive portals can also be used to trick unsuspecting users into revealing sensitive information, such as personal details, usernames, and passwords.
+
+This project was developed to explore how these techniques work and to raise awareness about online security risks.
+
+**Important:** The version published on this public GitHub repository is a controlled educational demonstration. It uses fixed dummy data and does not collect or store real user credentials or personal information. It is not the original real-data collection implementation.
+
+## ⚠️ SECURITY NOTICE
+
+> This page is part of a cybersecurity awareness project. It demonstrates potential online security risks.
+>
+> Fake or malicious captive portals can imitate legitimate Wi-Fi login pages and trick users into submitting personal information, usernames, email addresses, and passwords.
+>
+> Never enter personal information or login credentials into an unfamiliar Wi-Fi portal unless you have verified that it belongs to a trusted service.
+>
+> **This public demonstration uses fixed dummy data only. No real passwords or personal details are collected or stored.**
+
+## ✨ Features
+
+- ESP32 Wi-Fi Access Point
+- DNS Redirection
+- Embedded HTTP Web Server
+- Captive Portal Interface
+- Responsive Web Design
+- HTML, CSS and JavaScript
+- Fixed Dummy Data Demonstration
+- Wi-Fi Client Connection Monitoring
+- Cybersecurity Awareness Warning
+
+## 🛠️ Technologies Used
+
+| Technology  | Purpose                   |
+| ----------- | ------------------------- |
+| ESP32       | Main microcontroller      |
+| Arduino IDE | Development environment   |
+| C++         | Embedded programming      |
+| HTML5       | Web page structure        |
+| CSS3        | Interface design          |
+| JavaScript  | Client-side functionality |
+| WiFi.h      | Wi-Fi Access Point        |
+| DNSServer.h | DNS redirection           |
+| WebServer.h | HTTP web server           |
+
+## 🔌 Hardware Requirements
+
+- ESP32 Development Board
+- USB Data Cable
+- Computer or Laptop
+- Arduino IDE
+
+## 🖥️ Project Gallery
+
+### 1. Hardware Setup
+
+
+
+### 2. Captive Portal Interface
+
+
+
+### 3. Serial Monitor Output
+
+
+
+### 4. System Architecture
+
+
+
+## ⚙️ Installation and Setup
+
+1. Install the Arduino IDE.
+2. Install ESP32 board support.
+3. Clone or download this repository.
+4. Open the `.ino` project file.
+5. Select your ESP32 board.
+6. Select the correct COM port.
+7. Upload the code to your ESP32.
+8. Open the Serial Monitor at `115200` baud.
+9. Connect to the ESP32 demonstration Wi-Fi network.
+10. Open a browser and visit:
+
+`http://192.168.4.1`
+
+## 🔐 Security and Privacy
+
+This project is intended strictly for educational and cybersecurity awareness purposes.
+
+The public GitHub version has been modified to use predefined dummy values.
+
+- No real passwords are collected.
+- No real personal information is collected.
+- Form submissions do not transmit entered credentials to the ESP32.
+- No user credentials are stored.
+- The demonstration is designed for controlled testing and learning.
+
+**Please use this project only on devices and networks you own or have permission to test.**
+
+## 📚 Learning Outcomes
+
+Through this project, I explored:
+
+- ESP32 microcontroller programming.
+- Wi-Fi Access Point configuration.
+- DNS redirection concepts.
+- HTTP web server development.
+- Captive Portal functionality.
+- HTML, CSS and JavaScript integration.
+- Basic networking concepts.
+- Cybersecurity awareness and privacy practices.
+
+## 🚀 Future Improvements
+
+- Improve the web interface.
+- Develop a network monitoring dashboard.
+- Add additional cybersecurity awareness features.
+- Improve device connection monitoring.
+- Explore more IoT security concepts.
+
+## 👨‍💻 Author
+
+**Akila Viraj&#x20;**
+
+IoT Development | ESP32 | Arduino | Networking | Cybersecurity
+
+## 📄 License
+
+This project is intended for educational and cybersecurity awareness purposes.
